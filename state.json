@@ -435,8 +435,9 @@
   "titanic_led",
   "hindenburg_seconds",
   "pearl_radar_hawaii",
-  "krakatau_zvuk"
+  "krakatau_zvuk",
+  "guttenberg_bible_start"
  ],
- "last_post_id": "krakatau_zvuk",
- "last_run": "2026-12-08T22:16:15Z"
+ "last_post_id": "guttenberg_bible_start",
+ "last_run": "2026-12-09T03:07:56Z"
 }
