@@ -441,8 +441,9 @@
   "titanic_ice_warnings_2",
   "razvilka_10",
   "vasa_zatonul",
-  "pompeii_afternoon"
+  "pompeii_afternoon",
+  "titanic_ice_warnings"
  ],
- "last_post_id": "pompeii_afternoon",
- "last_run": "2026-12-11T04:16:11Z"
+ "last_post_id": "titanic_ice_warnings",
+ "last_run": "2026-12-11T08:48:05Z"
 }
