@@ -445,8 +445,9 @@
   "titanic_ice_warnings",
   "chelyabinsk_utro",
   "marconi_atlantic",
-  "trinity_choice"
+  "trinity_choice",
+  "tulip_crash"
  ],
- "last_post_id": "trinity_choice",
- "last_run": "2026-12-12T09:03:25Z"
+ "last_post_id": "tulip_crash",
+ "last_run": "2026-12-12T20:15:15Z"
 }
