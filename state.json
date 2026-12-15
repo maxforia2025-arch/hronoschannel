@@ -452,8 +452,9 @@
   "vasa_first_km",
   "boston_molasses",
   "wright_day",
-  "berlin_wall_fall"
+  "berlin_wall_fall",
+  "gutenberg_press_speed"
  ],
- "last_post_id": "berlin_wall_fall",
- "last_run": "2026-12-14T21:48:06Z"
+ "last_post_id": "gutenberg_press_speed",
+ "last_run": "2026-12-15T08:25:04Z"
 }
