@@ -454,8 +454,9 @@
   "wright_day",
   "berlin_wall_fall",
   "gutenberg_press_speed",
-  "telegram_horace"
+  "telegram_horace",
+  "gutenberg_line"
  ],
- "last_post_id": "telegram_horace",
- "last_run": "2026-12-15T13:37:16Z"
+ "last_post_id": "gutenberg_line",
+ "last_run": "2026-12-16T00:49:06Z"
 }
