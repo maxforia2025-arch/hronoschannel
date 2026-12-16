@@ -455,8 +455,9 @@
   "berlin_wall_fall",
   "gutenberg_press_speed",
   "telegram_horace",
-  "gutenberg_line"
+  "gutenberg_line",
+  "suez_open"
  ],
- "last_post_id": "gutenberg_line",
- "last_run": "2026-12-16T00:49:06Z"
+ "last_post_id": "suez_open",
+ "last_run": "2026-12-16T04:58:30Z"
 }
