@@ -466,8 +466,9 @@
   "franz_ferdinand_car",
   "vasa_ballast",
   "chernobyl_test_2",
-  "edison_menlo"
+  "edison_menlo",
+  "berlin_wall_slip"
  ],
- "last_post_id": "edison_menlo",
- "last_run": "2026-12-18T21:29:38Z"
+ "last_post_id": "berlin_wall_slip",
+ "last_run": "2026-12-19T10:22:56Z"
 }
